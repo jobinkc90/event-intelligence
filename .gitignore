@@ -1,0 +1,42 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local recordings, signal logs, generated databases, and outputs
+outputs/
+runs/
+tmp/
+models/
+data/*
+!data/samples/
+data/samples/*
+!data/samples/adas_synthetic_demo.mp4
+!data/samples/adas_synthetic_signals.csv
+!data/samples/video_log_manifest.csv
+*.sqlite
+*.sqlite3
+*.db
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pt
+*.onnx
+!data/samples/adas_synthetic_demo.mp4
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

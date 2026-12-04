@@ -1,0 +1,2 @@
+session_id,driver_id,original_filename,video_file,signal_csv,video_time_offset_seconds,acc_signals_available,aeb_signals_available,fcw_signals_available,bluecruise_signals_available,latest_analysis_status,visual_event_count,notes
+SYNTHETIC_DEMO,SYNTHETIC,adas_synthetic_demo.mp4,adas_synthetic_demo.mp4,adas_synthetic_signals.csv,0,yes,yes,yes,no,,,Synthetic demonstration only; not real vehicle data
